@@ -16,7 +16,7 @@ public static class Homework04
 
         foreach (var report in brandReports)
         {
-            Console.WriteLine($"{report.Brand}: Products={report.ProductCount}, " + $"Average rating={report.AverageRating:F2}, " + $"Best rating={report.BestRating}");
+            Console.WriteLine($"{report.Brand}: Products={report.ProductCount}, " + $"Average rating={report.AverageRating}, " + $"Best rating={report.BestRating}");
         }
     }
 }
