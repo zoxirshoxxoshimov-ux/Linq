@@ -11,6 +11,8 @@ Classwork10.Run();
 Classwork11.Run();
 Classwork12.Run();
 Classwork13.Run();
+Classwork14.Run();
+Classwork15.Run();
 
 Homework01.Run();
 Homework02.Run();
@@ -19,3 +21,6 @@ Homework04.Run();
 Homework05.Run();
 Homework06.Run();
 Homework07.Run();
+Homework08.Run();
+Homework09.Run();
+Homework10.Run();
